@@ -1,5 +1,5 @@
 To implement this system we built a microservice-based system that incorperates 7 microservices(in the first version) which each can be ran seperately and have their own database.
-![Alt text](http://imgur.com/a/mHOgn "System Overview")
+![Alt text](http://i.imgur.com/buq1Z2B.png "System Overview")
 
 * LedgerService - keeps track of the balance of all accounts in the system, and updates the balance of accounts after transactions.
 * PinService - Handles all incoming Pin/Atm requests and makes sure they are processed correctly in the system, issues Pin Cards to customers and keeps track of the accountNumber and customer each Pin Card belongs to.
