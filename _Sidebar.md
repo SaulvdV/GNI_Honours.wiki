@@ -1,4 +1,5 @@
-* [Home](/)
-* [Initial System Requirements](Initial-System-Requirements)
-* link2
-    + link3
+* [Home](https://github.com/Saulero/GNI_Honours/wiki)
+* [Initial System Requirements](https://github.com/Saulero/GNI_Honours/wiki/Initial-System-Requirements)
+* [System Overview](https://github.com/Saulero/GNI_Honours/wiki/System-overview)
+* [Extensions](https://github.com/Saulero/GNI_Honours/wiki/Extensions)
+    + [#1 API & Protocol](https://github.com/Saulero/GNI_Honours/wiki/API-&-Protocol-Extension)
