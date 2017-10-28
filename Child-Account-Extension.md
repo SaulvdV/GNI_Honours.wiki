@@ -1,4 +1,4 @@
 [Assignment](https://github.com/Saulero/GNI_Honours/blob/master/doc/Assignments/%2312%20Child%20Account.pdf)
  & [Reflection](https://github.com/Saulero/GNI_Honours/blob/master/doc/Reflection%20Documents/v13.0%20Reflection.pdf)
 
--
+This extension adds child accounts to the system. Child accounts are accounts meant for underage customers. An adult guardian then has to be assigned to said child account. A child account receives a higher amount of interest on their account, and are restricted in various ways as far as their user access goes. For example, they can't create new accounts, can't provide or revoke access, can't request a credit card, etc.
