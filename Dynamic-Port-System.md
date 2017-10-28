@@ -1,3 +1,4 @@
 A problem we started to walk into, was that some services depended on each other on startup, because of 2-way communication between them. Another problem was that the ports were hard coded, and the system would crash if a port wasn't available.
-Because of these reasons, we decided to implement a dynamic port system, where every service is allocated an available port on startup. This information is then communicated to the SystemInformationService. (the SysInfoService is started first, and the IP/Port of the SysInfoService is communicated to every new service on startup)
-When the SystemInformationService has received the service information from all of the services, this information is then sent to all the services, after which they are properly initiated.
+
+
+Because of these reasons, we decided to implement a dynamic port system, where every service is allocated an available port on startup. This information is then communicated to the SystemInformationService. (the SysInfoService is started first, and the IP/Port of the SysInfoService is communicated to every new service on startup) When the SystemInformationService has received the service information from all of the services, this information is then sent to all the services, after which they are properly initiated.
